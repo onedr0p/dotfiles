@@ -1,18 +1,11 @@
-tap "autobrr/mkbrr"
 tap "doodlescheduling/flux-build", "https://github.com/DoodleScheduling/flux-build.git", trusted: true
-tap "fluxcd/tap"
 tap "go-task/tap", trusted: true
 tap "home-operations/tap", trusted: true
 tap "homebrew/cask"
 tap "homebrew/core"
-tap "homeport/tap", trusted: true
 tap "josephpage/jetpack-io", trusted: true
 tap "kluctl/tap", trusted: true
-tap "netbirdio/tap"
 tap "postfinance/tap", trusted: true
-tap "siderolabs/tap", trusted: true
-tap "stefanprodan/tap", trusted: true
-tap "terror/tap"
 tap "utkuozdemir/pv-migrate"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
@@ -74,6 +67,8 @@ brew "ffmpeg"
 brew "findutils"
 # User-friendly command-line shell for UNIX-like operating systems
 brew "fish"
+# Open and extensible continuous delivery solution for Kubernetes
+brew "fluxcd"
 # Fort Knox for your secrets - flexible secret management tool
 brew "fnox"
 # Command-line fuzzy finder written in Go
@@ -118,6 +113,8 @@ brew "jo"
 brew "jq"
 # Handy way to save and run project-specific commands
 brew "just"
+# Language server for just
+brew "just-lsp"
 # Kubernetes CLI To Manage Your Clusters In Style!
 brew "k9s"
 # Fast and secure open-source backup
@@ -156,8 +153,8 @@ brew "media-info"
 brew "minijinja-cli"
 # Run a Kubernetes cluster locally
 brew "minikube"
-# Replacement for ls, cp and other commands for object storage
-brew "minio-mc"
+# Command-line tool for creating, modifying and inspecting torrent files
+brew "mkbrr"
 # Collection of tools that nobody wrote when UNIX was young
 brew "moreutils"
 # Program for MPEG audio stream validation
@@ -226,8 +223,6 @@ brew "starship"
 brew "stern"
 # SMTP command-line test tool
 brew "swaks"
-# Configuration helper for talos clusters
-brew "talhelper"
 # CLI for out-of-band management of Kubernetes nodes created by Talos
 brew "talosctl"
 # Command-line packet analyzer
@@ -266,14 +261,6 @@ brew "zizmor"
 brew "zoxide"
 # UNIX shell (command interpreter)
 brew "zsh"
-# Command-line tool for creating, modifying and inspecting torrent files
-brew "autobrr/mkbrr/mkbrr", trusted: true
-# Flux CLI
-brew "fluxcd/tap/flux", trusted: true
-# Netbird project.
-brew "netbirdio/tap/netbird", trusted: true
-# Language server for just
-brew "terror/tap/just-lsp", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
 # Command-line interface for 1Password
@@ -336,8 +323,8 @@ cask "latest"
 cask "microsoft-teams"
 # Music tagger
 cask "musicbrainz-picard"
-# Netbird UI Client
-cask "netbirdio/tap/netbird-ui", trusted: true
+# Client for WireGuard-based overlay networks
+cask "netbird-app"
 # Finds large, unwanted files and deletes them
 cask "omnidisksweeper"
 # Utility to uninstall apps and remove leftover files from old/uninstalled apps
