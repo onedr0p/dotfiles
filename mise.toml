@@ -63,3 +63,6 @@ else
     "$FISH" -c 'curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher update'
 fi
 '''
+
+[tools]
+uv = "0.13.5"
