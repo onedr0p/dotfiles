@@ -265,8 +265,6 @@ cask "1password-cli"
 cask "alt-tab"
 # Android SDK component
 cask "android-platform-tools"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
 # 3D model slicing software for 3D printers, maintained by Bambu Lab
 cask "bambu-studio"
 # Menu bar icon organiser
@@ -289,6 +287,8 @@ cask "codex"
 cask "discord"
 # Window peeking utility app
 cask "dockdoor"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Web browser
 cask "firefox"
 # Render and diff Flux GitOps repositories offline, without a cluster
@@ -382,7 +382,7 @@ krew "df-pv"
 krew "envsubst"
 krew "get-all"
 krew "klock"
-krew "kopiur/kopiur"
+krew "kopiur"
 krew "marvin"
 krew "netshoot/netshoot"
 krew "node-restart"
