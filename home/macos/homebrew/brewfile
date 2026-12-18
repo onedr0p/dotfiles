@@ -111,8 +111,6 @@ brew "jo"
 brew "jq"
 # Handy way to save and run project-specific commands
 brew "just"
-# Language server for just
-brew "just-lsp"
 # Kubernetes CLI To Manage Your Clusters In Style!
 brew "k9s"
 # Fast and secure open-source backup
