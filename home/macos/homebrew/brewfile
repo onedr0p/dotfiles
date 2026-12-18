@@ -39,8 +39,6 @@ brew "cidr2range"
 brew "cilium-cli"
 # Conventional Commits toolbox
 brew "cocogitto"
-# Container runtimes on MacOS (and Linux) with minimal setup
-brew "colima"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
 # Container Signing
@@ -181,8 +179,6 @@ brew "p7zip"
 brew "pgloader"
 # Fast, disk space efficient package manager
 brew "pnpm"
-# Tool for managing OCI containers and pods
-brew "podman"
 # Print the IP addresses in a given range
 brew "prips"
 # Modern replacement for ps written in Rust
